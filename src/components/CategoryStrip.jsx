@@ -6,21 +6,21 @@ const CATEGORIES = [
     tag: 'Everyday Ease',
     title: 'Casual & Resort',
     subtitle: 'Breathable linen dresses & relaxed silhouettes',
-    image: '/images/casual-linen-dress.jpg',
+    image: './images/casual-linen-dress.jpg',
   },
   {
     id: 'office',
     tag: 'Modern Tailoring',
     title: 'Office & Formal',
     subtitle: 'Sharp ivory suiting & draped silk workwear',
-    image: '/images/office-ivory-suit.jpg',
+    image: './images/office-ivory-suit.jpg',
   },
   {
     id: 'evening',
     tag: 'After Hours',
     title: 'Party & Evening',
     subtitle: 'Luminous bias-cut satin & cocktail gowns',
-    image: '/images/evening-emerald-gown.jpg',
+    image: './images/evening-emerald-gown.jpg',
   },
 ]
 

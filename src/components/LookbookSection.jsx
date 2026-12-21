@@ -20,7 +20,7 @@ export default function LookbookSection({ onShopLook, onSubscribe }) {
           <div className="lookbook-split">
             <div className="lookbook-media">
               <img
-                src="/images/hero-campaign.jpg"
+                src="./images/hero-campaign.jpg"
                 alt="Aurelia Atelier Tailoring Craftsmanship"
               />
             </div>

@@ -6,7 +6,7 @@ export const PRODUCTS = [
     categoryLabel: 'Casual & Resort',
     priceUSD: 145,
     badge: 'Bestseller',
-    image: '/images/casual-linen-dress.jpg',
+    image: './images/casual-linen-dress.jpg',
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Oatmeal', hex: '#D8CCBE' },
@@ -25,7 +25,7 @@ export const PRODUCTS = [
     categoryLabel: 'Office & Formal',
     priceUSD: 265,
     badge: 'New Arrival',
-    image: '/images/office-ivory-suit.jpg',
+    image: './images/office-ivory-suit.jpg',
     sizes: ['XS', 'S', 'M', 'L'],
     colors: [
       { name: 'Warm Cream', hex: '#EFE9DE' },
@@ -43,7 +43,7 @@ export const PRODUCTS = [
     categoryLabel: 'Party & Evening',
     priceUSD: 320,
     badge: 'Limited Edit',
-    image: '/images/evening-emerald-gown.jpg',
+    image: './images/evening-emerald-gown.jpg',
     sizes: ['XS', 'S', 'M', 'L'],
     colors: [
       { name: 'Deep Emerald', hex: '#1B4332' },
@@ -62,7 +62,7 @@ export const PRODUCTS = [
     categoryLabel: 'Casual & Resort',
     priceUSD: 175,
     badge: 'Atelier Essential',
-    image: '/images/casual-linen-set.jpg',
+    image: './images/casual-linen-set.jpg',
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Crisp White / Sand', hex: '#EAE3D5' },
@@ -80,7 +80,7 @@ export const PRODUCTS = [
     categoryLabel: 'Office & Formal',
     priceUSD: 210,
     badge: 'Editor’s Pick',
-    image: '/images/office-silk-blouse.jpg',
+    image: './images/office-silk-blouse.jpg',
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
     colors: [
       { name: 'Champagne / Espresso', hex: '#C7A987' },
@@ -98,7 +98,7 @@ export const PRODUCTS = [
     categoryLabel: 'Casual & Resort',
     priceUSD: 158,
     badge: 'Soft Knit',
-    image: '/images/casual-knit-cardigan.jpg',
+    image: './images/casual-knit-cardigan.jpg',
     sizes: ['XS', 'S', 'M', 'L'],
     colors: [
       { name: 'Terracotta Rose', hex: '#B97867' },

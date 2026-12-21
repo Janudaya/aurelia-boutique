@@ -5,7 +5,7 @@ export default function Hero({ onExploreCollection, onSelectCategory }) {
     <section id="top">
       <div className="hero">
         <img
-          src="/images/hero-campaign.jpg"
+          src="./images/hero-campaign.jpg"
           alt="Aurelia Atelier Women's Spring Collection"
           className="hero-bg"
         />
